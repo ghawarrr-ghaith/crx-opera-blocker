@@ -1,0 +1,152 @@
+/* ==========================================
+   POPUP - Opera GX Blocker (Refined)
+   Imports: variables.css, components.css
+   ========================================== */
+
+@import url('styles/variables.css');
+@import url('styles/components.css');
+
+/* === Popup Container === */
+body {
+  width: 340px;
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  padding: 20px;
+  border: 2px solid var(--border-main);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* === Header === */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--border-main);
+}
+
+header h1 {
+  font-size: 14px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 0;
+}
+
+header button {
+  transition: color 0.15s ease;
+}
+
+header button:hover {
+  color: var(--fbc-red) !important;
+}
+
+/* === Stats Section (Main Focus) === */
+.stats {
+  margin-bottom: 24px;
+}
+
+.stat-box {
+  background-color: var(--bg-card);
+  border: 2px solid var(--border-main);
+  border-radius: var(--radius);
+  /* 0px */
+  padding: 24px 16px;
+  text-align: center;
+  box-shadow: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.stat-number {
+  font-family: monospace;
+  font-size: 48px;
+  font-weight: 700;
+  color: var(--fbc-red);
+  line-height: 1;
+  margin-bottom: 8px;
+  letter-spacing: -0.05em;
+}
+
+.stat-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  letter-spacing: 0.1em;
+}
+
+/* === Status Indicator === */
+.status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding: 12px;
+  background-color: var(--bg-card);
+  border: 2px solid var(--border-main);
+  border-radius: var(--radius);
+}
+
+.status-indicator {
+  width: 12px;
+  height: 12px;
+  background-color: #22c55e;
+  /* Green */
+  border: 2px solid var(--border-main);
+  border-radius: 50%;
+}
+
+.status-indicator.inactive {
+  background-color: var(--text-secondary);
+}
+
+.status span {
+  font-family: monospace;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text-primary);
+}
+
+/* === Buttons === */
+.reset-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: transparent;
+  border: 2px solid var(--border-main);
+  color: var(--text-secondary);
+  font-family: monospace;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.2s;
+  border-radius: var(--radius);
+  margin-bottom: 20px;
+}
+
+.reset-btn:hover {
+  background-color: var(--bg-card);
+  color: var(--fbc-red);
+  border-color: var(--fbc-red);
+}
+
+/* === Info Section === */
+.info {
+  text-align: center;
+  border-top: 1px solid var(--border-main);
+  padding-top: 16px;
+}
+
+.info p {
+  font-family: monospace;
+  font-size: 11px;
+  color: var(--text-secondary);
+  margin: 0;
+}

@@ -1,0 +1,43 @@
+/* ==========================================
+   BUTTONS COMPONENT
+   Primary, destructive, and utility buttons
+   ========================================== */
+
+.btn {
+    padding: 0 1.5rem;
+    height: 44px;
+    border: 2px solid var(--border-main);
+    border-radius: var(--radius);
+    /* 0px */
+    background-color: var(--btn-primary-bg);
+    color: var(--btn-primary-text);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-family: monospace;
+    cursor: pointer;
+    transition: transform 0.1s, box-shadow 0.1s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn:hover {
+    transform: translate(-1px, -1px);
+    box-shadow: 3px 3px 0 var(--fbc-red);
+}
+
+.btn:active {
+    transform: translate(1px, 1px);
+    box-shadow: none;
+}
+
+.btn-destructive {
+    background-color: transparent;
+    color: var(--fbc-red);
+    border-color: var(--fbc-red);
+}
+
+.btn-destructive:hover {
+    background-color: var(--fbc-red);
+    color: white;
+}

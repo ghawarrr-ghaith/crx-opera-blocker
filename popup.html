@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Opera GX Blocker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <h1>OPERA // GX BLOCKER</h1>
+      <button id="themeToggle" title="Toggle Dark Mode"
+        style="background:none; border:none; cursor:pointer; color: var(--text-secondary); padding: 4px;">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </header>
+
+    <div class="stats">
+      <div class="stat-box">
+        <div class="stat-number" id="blockedCount">0</div>
+        <div class="stat-label">Downloads Blocked</div>
+      </div>
+    </div>
+
+    <div class="status">
+      <div class="status-indicator active"></div>
+      <span>Protection Active</span>
+    </div>
+
+    <button id="resetBtn" class="reset-btn">Reset Counter</button>
+
+    <div class="info">
+      <p>Blocking all Opera browser downloads</p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>

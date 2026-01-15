@@ -1,0 +1,108 @@
+/* ==========================================
+   REMEDY CONTROL - ALERTS & NOTIFICATIONS
+   Strict Brutalist Aesthetic (0px, High Contrast)
+   ========================================== */
+
+.alert {
+    padding: 12px 16px;
+    margin: 16px 0;
+    border: 2px solid var(--border-main);
+    background-color: var(--bg-card);
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    position: relative;
+    transition: all 0.2s ease;
+}
+
+.alert-icon {
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.alert-content {
+    flex: 1;
+}
+
+.alert-title {
+    font-family: monospace;
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 4px;
+    display: block;
+}
+
+.alert-message {
+    font-size: 12px;
+    line-height: 1.4;
+    color: var(--text-primary);
+}
+
+/* === Error Alert (FBC Red) === */
+.alert-error {
+    border-color: var(--fbc-red);
+    background-color: rgba(230, 25, 25, 0.05);
+    /* Very subtle red tint */
+}
+
+.alert-error .alert-title {
+    color: var(--fbc-red);
+}
+
+.alert-error::before {
+    content: "WARNING";
+    position: absolute;
+    top: -10px;
+    left: 12px;
+    background: var(--fbc-red);
+    color: white;
+    font-size: 9px;
+    font-family: monospace;
+    padding: 2px 6px;
+    font-weight: 800;
+}
+
+/* === Success Alert === */
+.alert-success {
+    border-color: #22c55e;
+}
+
+.alert-success .alert-title {
+    color: #22c55e;
+}
+
+/* === Shake Animation for Errors === */
+.shake-alert {
+    animation: alert-shake 0.4s cubic-bezier(.36, .07, .19, .97) both;
+}
+
+@keyframes alert-shake {
+
+    10%,
+    90% {
+        transform: translate3d(-1px, 0, 0);
+    }
+
+    20%,
+    80% {
+        transform: translate3d(2px, 0, 0);
+    }
+
+    30%,
+    50%,
+    70% {
+        transform: translate3d(-4px, 0, 0);
+    }
+
+    40%,
+    60% {
+        transform: translate3d(4px, 0, 0);
+    }
+}
+
+/* Dark Mode Overrides */
+[data-theme="dark"] .alert-error {
+    background-color: rgba(230, 25, 25, 0.15);
+}

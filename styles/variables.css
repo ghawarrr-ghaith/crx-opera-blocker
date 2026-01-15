@@ -1,0 +1,59 @@
+/* ==========================================
+   REMEDY CONTROL - FBC DESIGN SYSTEM
+   Variables & Themes
+   ========================================== */
+
+:root {
+    /* === FBC Color Palette === */
+    --fbc-red: #E61919;
+    --fbc-red-dim: #991111;
+    --director-black: #0F0F0F;
+    --concrete-grey: #F0F0F0;
+    --concrete-dark: #D4D4D4;
+    --stone-dark: #2D2D2D;
+    --document-white: #FFFFFF;
+
+    /* === Light Theme (Bureau Office) === */
+    --bg-main: var(--concrete-grey);
+    --bg-card: var(--document-white);
+    --bg-sidebar: var(--document-white);
+
+    --text-primary: var(--director-black);
+    --text-secondary: #525252;
+    --text-accent: var(--fbc-red);
+
+    --border-main: var(--director-black);
+    --border-dim: #A3A3A3;
+
+    --btn-primary-bg: var(--director-black);
+    --btn-primary-text: var(--document-white);
+
+    /* === Brutalist Design === */
+    --radius: 0px;
+    /* STRICT 0px - NO EXCEPTIONS */
+    --shadow: none;
+    /* Flat design only */
+}
+
+/* === Dark Theme (The Oldest House) === */
+[data-theme="dark"] {
+    --bg-main: var(--director-black);
+    --bg-card: var(--stone-dark);
+    --bg-sidebar: var(--stone-dark);
+
+    --text-primary: var(--document-white);
+    --text-secondary: #A3A3A3;
+
+    --border-main: var(--document-white);
+    --border-dim: #525252;
+
+    --btn-primary-bg: var(--fbc-red);
+    --btn-primary-text: var(--document-white);
+}
+
+/* === Global Reset === */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}

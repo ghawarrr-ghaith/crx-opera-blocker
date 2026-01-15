@@ -1,0 +1,13 @@
+/* ==========================================
+   REMEDY CONTROL - COMPONENTS INDEX
+   Imports all component modules
+   ========================================== */
+
+@import url('cards.css');
+@import url('buttons.css');
+@import url('inputs.css');
+@import url('switches.css');
+@import url('tables.css');
+@import url('icons.css');
+@import url('alerts.css');
+@import url('utilities.css');

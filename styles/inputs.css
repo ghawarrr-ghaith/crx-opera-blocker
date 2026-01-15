@@ -1,0 +1,39 @@
+/* ==========================================
+   INPUTS COMPONENT
+   Form inputs and text fields
+   ========================================== */
+
+.input-large {
+    flex: 1;
+    padding: 0.75rem 1rem;
+    border: 2px solid var(--border-main);
+    border-radius: var(--radius);
+    /* 0px */
+    background-color: var(--bg-card);
+    color: var(--text-primary);
+    font-family: monospace;
+    font-size: 0.9rem;
+    outline: none;
+}
+
+.input-large:focus {
+    border-color: var(--fbc-red);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="url"] {
+    border: 2px solid var(--border-main);
+    border-radius: var(--radius);
+    /* 0px */
+    background-color: var(--bg-card);
+    color: var(--text-primary);
+    font-family: monospace;
+    outline: none;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="url"]:focus {
+    border-color: var(--fbc-red);
+}

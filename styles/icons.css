@@ -1,0 +1,29 @@
+/* ==========================================
+   ICON BOXES COMPONENT
+   Icon containers with color variants
+   ========================================== */
+
+.icon-box {
+    width: 48px;
+    height: 48px;
+    border: 2px solid var(--border-main);
+    border-radius: var(--radius);
+    /* 0px */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--document-white);
+    color: var(--director-black);
+}
+
+.icon-box.red {
+    color: var(--fbc-red);
+}
+
+.icon-box.orange {
+    color: #f97316;
+}
+
+.icon-box.yellow {
+    color: #eab308;
+}

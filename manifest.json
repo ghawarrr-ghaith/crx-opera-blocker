@@ -1,0 +1,23 @@
+{
+    "manifest_version": 3,
+    "name": "Opera Browser Blocker",
+    "version": "1.0",
+    "description": "Blocks unwanted Opera browser installer downloads (all variants).",
+    "permissions": [
+        "downloads",
+        "notifications",
+        "storage"
+    ],
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": "icon.png"
+    },
+    "background": {
+        "service_worker": "background.js"
+    },
+    "icons": {
+        "16": "icon.png",
+        "48": "icon.png",
+        "128": "icon.png"
+    }
+}

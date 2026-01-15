@@ -1,0 +1,43 @@
+/* ==========================================
+   CARDS COMPONENT
+   Card layouts with headers, bodies, footers
+   ========================================== */
+
+.card {
+    background-color: var(--bg-card);
+    border: 2px solid var(--border-main);
+    border-radius: var(--radius);
+    /* 0px */
+    margin-bottom: 2rem;
+    box-shadow: var(--shadow);
+    /* none */
+}
+
+.card-header {
+    padding: 1.5rem;
+    border-bottom: 2px solid var(--border-main);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background-color: var(--bg-main);
+}
+
+.card-header h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.card-footer {
+    padding: 1rem 1.5rem;
+    background-color: var(--bg-main);
+    border-top: 2px solid var(--border-main);
+    display: flex;
+    align-items: center;
+    font-family: monospace;
+    font-size: 0.8rem;
+}

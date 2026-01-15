@@ -1,0 +1,23 @@
+/* ==========================================
+   TABLES COMPONENT
+   Data tables and list views
+   ========================================== */
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: monospace;
+}
+
+.data-table th {
+    text-align: left;
+    padding: 1rem;
+    border-bottom: 2px solid var(--border-main);
+    text-transform: uppercase;
+    font-size: 0.75rem;
+}
+
+.data-table td {
+    padding: 1rem;
+    border-bottom: 1px solid var(--border-dim);
+}
